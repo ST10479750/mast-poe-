@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Christoffel's Kitchen",
+    "slug": "christoffels-kitchen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.jpg",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "web": {}
+  }
+}
