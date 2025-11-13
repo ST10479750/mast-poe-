@@ -6,7 +6,7 @@ Christoffel's Kitchen is a comprehensive restaurant management and customer orde
 ---
 
 ## Features
-- **Chef Login & Controls:** Secure chef login, menu management, add/edit/remove items, and manage today's specials.
+- **Chef Login & Controls:** Secure chef login through tapping on the logo to use login credentials, menu management, add/edit/remove items, and manage today's specials.
 - **Menu Management:** Add, edit, and remove dishes/beverages. Advanced sorting and filtering by type, course, and price.
 - **Today's Specials:** Chef can mark items or combos as specials, set new prices, and display old prices.
 - **Combo Specials:** Create combo specials by selecting two dishes and setting a combo price.
